@@ -88,10 +88,10 @@ function renderLadder() {
     if (currentLevel >= 10 && !lifelinesUsed["ll-pablito"]) {
         isPablitoUnlocked = true;
         btnPablito.classList.remove('locked');
-        btnPablito.innerHTML = "🧙‍♂️ Pablito";
+        btnPablito.textContent = "🧙‍♂️ Pablito";
     } else if (!isPablitoUnlocked) {
         btnPablito.classList.add('locked');
-        btnPablito.innerHTML = "🔒 Pablito (Nvl 11)";
+        btnPablito.textContent = "🔒 Pablito (Nvl 11)";
     }
 }
 
@@ -350,7 +350,7 @@ function markUsed(id) {
     lifelinesUsed[id] = true;
     document.getElementById(id).classList.add('used');
     if (id === "ll-pablito") {
-        document.getElementById(id).innerHTML = "🧙‍♂️ Pablito (Gastado)";
+        document.getElementById(id).textContent = "🧙‍♂️ Pablito (Gastado)";
     }
 }
 
